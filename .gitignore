@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+reports/
+tests/output/
+# test CA private keys: regenerate with tests/make_certs.py, never commit
+tests/certs/
+build/
+dist/
+*.spec
